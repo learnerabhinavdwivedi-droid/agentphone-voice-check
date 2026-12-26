@@ -1,0 +1,12 @@
+{
+  "name": "agentphone-voice-check",
+  "version": "0.1.0",
+  "description": "Test an AgentPhone voice webhook from your terminal: correct replies, signatures and time to first speech. No call, no account.",
+  "type": "module",
+  "bin": { "agentphone-voice-check": "src/cli.js" },
+  "files": ["src"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["agentphone", "voice", "webhook", "latency", "testing"],
+  "license": "MIT"
+}
